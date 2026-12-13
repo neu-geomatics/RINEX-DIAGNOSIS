@@ -1,0 +1,15 @@
+name: rinex-diagnosis
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.13
+  - pyside6
+  - pytest
+  - ruff
+  - matplotlib
+  - reportlab
+  - openpyxl
+  - numpy
+  - curl

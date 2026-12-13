@@ -1,0 +1,3 @@
+##Username and Password for Cddis, as it is needed for ephemerides downloads.
+username:rinex_diagnosis
+password:RinexDiagnosis.123
