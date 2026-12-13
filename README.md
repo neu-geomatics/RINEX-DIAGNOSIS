@@ -75,7 +75,7 @@ At first launch, the software creates `atx/` and `config/` folders in the main d
 
 ### CDDIS credentials
 
-Enter your NASA Earthdata username and password in `cddis_user.txt` in the main directory. The software then creates an `_netrc` file in the same directory for authentication. If you change your credentials later, update or delete the existing `_netrc` file, because changes to `cddis_user.txt` are not copied into it. Do not commit either file. Both are listed in `.gitignore`.
+Enter your NASA Earthdata username and password in `cddis_user.txt` in the main directory. The software then creates an `_netrc` file in the same directory for authentication. If you change your credentials later, update or delete the existing `_netrc` file, because changes to `cddis_user.txt` are not copied into it.
 
 ### Uninstallation
 
