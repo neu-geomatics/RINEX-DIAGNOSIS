@@ -1,4 +1,4 @@
-# RINEX DIAGNOSIS ver. 1.0 (last updated on 2026-10-26)
+# RINEX DIAGNOSIS ver. 1.0 (last updated on 2026-12-13)
 
 <p align="center">
   <img src="installer-assets/NEU_logo.png" alt="Necmettin Erbakan University" width="60" height="60">
