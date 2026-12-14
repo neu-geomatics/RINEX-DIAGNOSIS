@@ -46,7 +46,7 @@ If you use RINEX DIAGNOSIS in your work, please cite it as:
 
 ### Requirements
 
-* Windows, Linux or macOS
+* Windows 10 or later (64-bit), Linux or macOS
 * [Conda](https://docs.conda.io/) (Miniconda or Anaconda)
 * A [NASA Earthdata](https://urs.earthdata.nasa.gov/) account, for downloads from CDDIS
 
